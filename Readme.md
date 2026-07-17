@@ -88,8 +88,7 @@ The script will:
 ## Notes
 
 - The pairplot and accuracy-vs-`k` plot windows will pause script execution (via `plt.show()`) until closed, depending on your environment/backend.
-- The final print statement compares a prediction for `X_test_scaled[0]` against `y_test[25]`, which are different samples — this is likely a bug in the original script if a matched actual/predicted pair was intended (it should probably reference `y_test[0]`).
 
 ## License
 
-No license specified — add one if you plan to share or reuse this code.
+No license specified 
